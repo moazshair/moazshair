@@ -10,7 +10,7 @@ Third-year Information Technology student at Delta Technological University (Fac
 - Windows Server 2025 and Active Directory
 
 **What is here**
-- [network-admin-lab](https://github.com/moazshair-ship-it/network-admin-lab): an Active Directory and Group Policy lab I ran in my own VMware environment, written up end to end
+- [network-admin-lab](https://github.com/moazshair/network-admin-lab): an Active Directory and Group Policy lab I ran in my own VMware environment, written up end to end
 - Notes from what I study
 
 **Tools I work with**
