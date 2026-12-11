@@ -1,16 +1,20 @@
-## Hi there 👋
+### Moaz Mahmood
 
-<!--
-**moazshair-ship-it/moazshair-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT student · networking · CCNA in progress
 
-Here are some ideas to get you started:
+Third-year Information Technology student at Delta Technological University (Faculty of Industry and Energy Technology), Egypt, specializing in networking.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Learning now**
+- Cisco CCNA 200-301
+- Packet Tracer labs
+- Windows Server 2025 and Active Directory
+
+**What is here**
+- Lab write-ups from my college work, written up properly so the steps and the reasoning are both visible
+- Notes from what I study
+
+**Certifications**
+- UI/UX Design and Freelancing Camp, 56 hours (May 2026)
+
+**Tools I work with**
+Windows Server · Active Directory · Group Policy · VMware Workstation · Cisco Packet Tracer · Java (learning)
