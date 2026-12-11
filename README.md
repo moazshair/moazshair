@@ -10,11 +10,13 @@ Third-year Information Technology student at Delta Technological University (Fac
 - Windows Server 2025 and Active Directory
 
 **What is here**
-- Lab write-ups from my college work, written up properly so the steps and the reasoning are both visible
+- [network-admin-lab](https://github.com/moazshair-ship-it/network-admin-lab): an Active Directory and Group Policy lab I ran in my own VMware environment, written up end to end
 - Notes from what I study
 
-**Certifications**
-- UI/UX Design and Freelancing Camp, 56 hours (May 2026)
-
 **Tools I work with**
+
 Windows Server · Active Directory · Group Policy · VMware Workstation · Cisco Packet Tracer · Java (learning)
+
+**Certification**
+
+- UI/UX Design and Freelancing Camp, 56 hours (May 2026)
